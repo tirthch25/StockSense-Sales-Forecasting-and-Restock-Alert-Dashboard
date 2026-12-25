@@ -1,0 +1,19 @@
+# Local report / specification (kept local, not pushed)
+REPORT.md
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated local data and database
+data/*.csv
+data/*.db
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
