@@ -1,1 +1,6 @@
-# Planned: Local Streamlit configuration
+[server]
+address = "localhost"
+port = 9500
+
+[browser]
+gatherUsageStats = false

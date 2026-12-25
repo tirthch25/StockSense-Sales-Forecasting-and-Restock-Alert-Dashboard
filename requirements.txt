@@ -1,1 +1,4 @@
-# Planned Python dependencies (to be added during implementation)
+pandas
+numpy
+scikit-learn
+streamlit
